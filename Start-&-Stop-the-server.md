@@ -1,0 +1,1 @@
+To start and stop the server, simply go to the "Start server / edit start options" tab. You will also be able to edit the allocated RAM for your server. The server needs to be _``stopped``_ to change RAM.
