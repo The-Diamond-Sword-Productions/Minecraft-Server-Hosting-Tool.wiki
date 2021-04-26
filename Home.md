@@ -5,7 +5,7 @@
 
 ### **Documentation :**
 
-- Home
+- [Home](https://github.com/The-Diamond-Sword-Productions/Minecraft-Server-Hosting-Tool/wiki)
 - Get started
      - Installing
      - Starting
