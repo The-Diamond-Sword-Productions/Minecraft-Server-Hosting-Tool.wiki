@@ -1,1 +1,2 @@
-To install a server on your computer, please select a folder (empty), select your Minecraft version, select if you want a bat file and if so, how much memory you give it. Then, press "Click here to install a server on your computer" and you're all set to go.
+To install a new server, go to the "Install new server" tab.
+![](https://www.dropbox.com/home/Minecraft%20Server%20Hosting%20Tool/wiki%20images?preview=Server+install+tab.PNG)
