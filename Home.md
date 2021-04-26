@@ -1,4 +1,5 @@
 # **This page is work in progress !**
+The tool is not out yet, we are just messing around with the wiki.
 
 ### **Links :**
 
